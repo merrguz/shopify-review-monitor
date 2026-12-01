@@ -104,14 +104,14 @@
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 68
+    "total_reviews_seen": 67
    },
    "accessibilityway": {
     "negative_expected": 0,
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 53
+    "total_reviews_seen": 52
    },
    "accessibly-app": {
     "negative_expected": 3,
