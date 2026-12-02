@@ -104,14 +104,14 @@
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 67
+    "total_reviews_seen": 68
    },
    "accessibilityway": {
     "negative_expected": 0,
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 52
+    "total_reviews_seen": 56
    },
    "accessibly-app": {
     "negative_expected": 3,
@@ -183,7 +183,7 @@
     "negative_parsed": 3,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 17
+    "total_reviews_seen": 18
    },
    "accsible": {
     "negative_expected": 0,
@@ -232,7 +232,7 @@
     "negative_parsed": 3,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 61
+    "total_reviews_seen": 62
    },
    "alttext-ai": {
     "negative_expected": 15,
@@ -344,7 +344,7 @@
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 31
+    "total_reviews_seen": 32
    },
    "scanify-accessibility-scan": {
     "negative_expected": 0,
@@ -358,7 +358,7 @@
     "negative_parsed": 3,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 334
+    "total_reviews_seen": 335
    },
    "semantic": {
     "negative_expected": 0,
@@ -403,11 +403,11 @@
     "total_reviews_seen": 0
    },
    "userway-accessibility": {
-    "negative_expected": 3,
-    "negative_parsed": 3,
+    "negative_expected": 4,
+    "negative_parsed": 4,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 11
+    "total_reviews_seen": 12
    },
    "wcag-tool": {
     "negative_expected": 0,
@@ -485,6 +485,7 @@
   "shopify:smartalt-ai-alt-text:2391453",
   "shopify:userway-accessibility:1588515",
   "shopify:userway-accessibility:1735740",
-  "shopify:userway-accessibility:1818136"
+  "shopify:userway-accessibility:1818136",
+  "shopify:userway-accessibility:2448188"
  ]
 }
