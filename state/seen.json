@@ -104,14 +104,14 @@
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 68
+    "total_reviews_seen": 71
    },
    "accessibilityway": {
     "negative_expected": 0,
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 56
+    "total_reviews_seen": 57
    },
    "accessibly-app": {
     "negative_expected": 3,
@@ -183,7 +183,7 @@
     "negative_parsed": 3,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 18
+    "total_reviews_seen": 19
    },
    "accsible": {
     "negative_expected": 0,
@@ -232,7 +232,7 @@
     "negative_parsed": 3,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 62
+    "total_reviews_seen": 60
    },
    "alttext-ai": {
     "negative_expected": 15,
@@ -358,7 +358,7 @@
     "negative_parsed": 3,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 335
+    "total_reviews_seen": 334
    },
    "semantic": {
     "negative_expected": 0,
