@@ -139,7 +139,7 @@
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 45
+    "total_reviews_seen": 44
    },
    "accessifyai": {
     "negative_expected": 0,
@@ -218,7 +218,7 @@
     "negative_parsed": 2,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 244
+    "total_reviews_seen": 242
    },
    "altguard-1": {
     "negative_expected": 0,
@@ -232,7 +232,7 @@
     "negative_parsed": 3,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 58
+    "total_reviews_seen": 57
    },
    "alttext-ai": {
     "negative_expected": 15,
@@ -312,11 +312,11 @@
     "total_reviews_seen": 0
    },
    "isonomy-web-accessibility": {
-    "negative_expected": 3,
-    "negative_parsed": 3,
+    "negative_expected": 2,
+    "negative_parsed": 2,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 39
+    "total_reviews_seen": 38
    },
    "kokua": {
     "negative_expected": 0,
