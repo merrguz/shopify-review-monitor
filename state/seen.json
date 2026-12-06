@@ -39,10 +39,8 @@
    "accesscomply": {
     "negative_expected": 0,
     "negative_parsed": 0,
-    "notes": [
-     "reviews page 404 and listing unreachable: gave up on https://apps.shopify.com/accesscomply after 4 attempts: 429 rate limited"
-    ],
-    "ok": false,
+    "notes": [],
+    "ok": true,
     "total_reviews_seen": 0
    },
    "accessease": {
@@ -50,7 +48,7 @@
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 68
+    "total_reviews_seen": 67
    },
    "accessfix": {
     "negative_expected": 0,
