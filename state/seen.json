@@ -20,7 +20,7 @@
     "negative_parsed": 2,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 97
+    "total_reviews_seen": 96
    },
    "access-readiness-doctor": {
     "negative_expected": 0,
@@ -104,7 +104,7 @@
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 72
+    "total_reviews_seen": 73
    },
    "accessibilityway": {
     "negative_expected": 0,
@@ -358,7 +358,7 @@
     "negative_parsed": 3,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 333
+    "total_reviews_seen": 332
    },
    "semantic": {
     "negative_expected": 0,
