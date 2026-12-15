@@ -104,7 +104,7 @@
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 73
+    "total_reviews_seen": 74
    },
    "accessibilityway": {
     "negative_expected": 0,
@@ -114,11 +114,11 @@
     "total_reviews_seen": 61
    },
    "accessibly-app": {
-    "negative_expected": 3,
-    "negative_parsed": 3,
+    "negative_expected": 4,
+    "negative_parsed": 4,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 27
+    "total_reviews_seen": 28
    },
    "accessifix-ai": {
     "negative_expected": 0,
@@ -218,7 +218,7 @@
     "negative_parsed": 2,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 244
+    "total_reviews_seen": 243
    },
    "altguard-1": {
     "negative_expected": 0,
@@ -267,7 +267,7 @@
     "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 27
+    "total_reviews_seen": 28
    },
    "easy-accessibility-ada-aid": {
     "negative_expected": 0,
@@ -441,6 +441,7 @@
   "shopify:accessibility-enabler-increase-sales-with-disability-friendly-site:549914",
   "shopify:accessibility-enabler-increase-sales-with-disability-friendly-site:610332",
   "shopify:accessibly-app:1724762",
+  "shopify:accessibly-app:2461877",
   "shopify:accessibly-app:820345",
   "shopify:accessibly-app:842831",
   "shopify:accesswidget:1441415",
