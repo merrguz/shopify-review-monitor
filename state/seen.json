@@ -403,11 +403,11 @@
     "total_reviews_seen": 0
    },
    "userway-accessibility": {
-    "negative_expected": 4,
-    "negative_parsed": 4,
+    "negative_expected": 0,
+    "negative_parsed": 0,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 12
+    "total_reviews_seen": 0
    },
    "wcag-tool": {
     "negative_expected": 0,
