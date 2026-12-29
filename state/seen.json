@@ -312,11 +312,11 @@
     "total_reviews_seen": 0
    },
    "isonomy-web-accessibility": {
-    "negative_expected": 2,
-    "negative_parsed": 2,
+    "negative_expected": 3,
+    "negative_parsed": 3,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 39
+    "total_reviews_seen": 41
    },
    "kokua": {
     "negative_expected": 0,
@@ -358,7 +358,7 @@
     "negative_parsed": 3,
     "notes": [],
     "ok": true,
-    "total_reviews_seen": 336
+    "total_reviews_seen": 337
    },
    "semantic": {
     "negative_expected": 0,
@@ -478,6 +478,7 @@
   "shopify:isonomy-web-accessibility:1741591",
   "shopify:isonomy-web-accessibility:2120423",
   "shopify:isonomy-web-accessibility:2216113",
+  "shopify:isonomy-web-accessibility:2475477",
   "shopify:sea-accessibility-ada-wcag:1719728",
   "shopify:sea-accessibility-ada-wcag:1796401",
   "shopify:sea-accessibility-ada-wcag:1827421",
